@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loding App</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <style>
+
+   #p{
+    display: none;
+   }
+    </style>
+  </head>
+
+  <body>
+    <h1 class="text-center text-light bg-primary p-2">Loading App</h1>
+    <div class="text-center mt-5">
+      <div class="spinner-border text-dark" id="spn" role="status">
+        <span class="visually-hidden" >Loading...</span>
+      </div >
+      <div class="border mx-auto p-2 mt-3" id="p" style="height: 300px; width: 500px;">
+        <h1 class="text-danger ">Welcome To My WebPage</h1>
+        <hr>  
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil ipsum soluta corrupti perspiciatis odit omnis aliquam eaque dignissimos at accusamus?</p>
+        <button class="btn btn-danger">Read more</button>
+      </div>
+    </div>
+
+
+    <script>
+      let spn = document.getElementById('spn')
+      let p = document.getElementById('p')
+
+      setTimeout(()=>{
+        spn.style.display = 'none'
+       p.style.display = 'block'
+      },2000)
+    </script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
